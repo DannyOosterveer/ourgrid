@@ -27,7 +27,7 @@ Dankzij deze integratie kun je automatisch meedoen aan uitdagingen om netcongest
 ## Vereisten
 
 - Een actief OurGrid-account
-- De OurGrid app, met daarin je gebruikersdata (te vinden onder Apparaten → Jouw huis automatisering)
+- De OurGrid app, met daarin je gebruikersdata (te vinden onder **Apparaten → Jouw huis automatisering → Instructies**)
 
 <!-- ha-marketplace:exclude-start -->
 ## Installatie via HACS
@@ -46,11 +46,14 @@ Kopieer de map `custom_components/ourgrid/` naar de map `custom_components/` in 
 
 1. Ga naar **Instellingen → Apparaten & diensten → Integratie toevoegen**
 2. Zoek op `OurGrid`
-3. Vul de volgende gegevens in (te vinden in de OurGrid app onder Apparaten → Jouw huis automatisering):
+3. Vul de volgende gegevens in. Je vindt ze allemaal op één scherm in de OurGrid app: ga naar **Apparaten** en klik bij **Jouw huis automatisering** op **Instructies**. Bovenaan dat scherm staan onder "Inloggegevens" alle vier de waarden:
+
+![Inloggegevens in de OurGrid app](docs/ourgrid-app-instructies.png)
+
 
 | Veld | Omschrijving |
 |------|--------------|
-| **Regio** | Jouw OurGrid-regio (bijv. `arnhem`) |
+| **Regio** | Jouw OurGrid-regio, de naam van jouw pilotgebied (bijv. `arnhem` of `hilversum`) |
 | **Client ID** | Jouw unieke client-ID |
 | **Client Secret** | Jouw wachtwoord / geheime sleutel |
 | **Challenge Asset ID** | Asset ID van de uitdagingsmodule |

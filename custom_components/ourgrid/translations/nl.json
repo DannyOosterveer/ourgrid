@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "OurGrid instellen",
-        "description": "Verbind je OurGrid-account om netcongestiesignalen te ontvangen. Je vindt jouw gegevens in de OurGrid app in de instructies die je ziet onder 'Apparaten > Jouw huis automatisering'.",
+        "description": "Verbind je OurGrid-account om netcongestiesignalen te ontvangen. Je vindt alle gegevens in de OurGrid app: ga naar 'Apparaten', klik bij 'Jouw huis automatisering' op 'Instructies'. Bovenaan dat scherm staan onder 'Inloggegevens' alle vier de waarden.",
         "data": {
           "realm": "Regio",
           "client_id": "Client ID",
@@ -12,7 +12,7 @@
           "meter_asset_id": "Meter Asset ID"
         },
         "data_description": {
-          "realm": "De naam van je OurGrid-regio (bijv. arnhem)",
+          "realm": "De naam van je OurGrid-regio / pilotgebied (bijv. arnhem of hilversum)",
           "client_id": "Je client ID",
           "client_secret": "Je client secret / wachtwoord",
           "challenge_asset_id": "Het OpenRemote asset ID voor de uitdagingsdata",
@@ -29,7 +29,7 @@
           "meter_asset_id": "Meter Asset ID"
         },
         "data_description": {
-          "realm": "De naam van je OurGrid-regio (bijv. arnhem)",
+          "realm": "De naam van je OurGrid-regio / pilotgebied (bijv. arnhem of hilversum)",
           "client_id": "Je client ID",
           "client_secret": "Je client secret / wachtwoord",
           "challenge_asset_id": "Het OpenRemote asset ID voor de uitdagingsdata",

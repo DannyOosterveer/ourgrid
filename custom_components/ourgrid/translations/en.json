@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Set up OurGrid",
-        "description": "Connect your OurGrid account to monitor grid congestion signals. You can find your credentials in the OurGrid app under 'Devices > Your home automation'.",
+        "description": "Connect your OurGrid account to monitor grid congestion signals. You can find all credentials in the OurGrid app: go to 'Devices', then tap 'Instructions' under 'Your home automation'. All four values are listed at the top of that screen under 'Credentials'.",
         "data": {
           "realm": "Region",
           "client_id": "Client ID",
@@ -12,7 +12,7 @@
           "meter_asset_id": "Meter Asset ID"
         },
         "data_description": {
-          "realm": "Your OurGrid region name (e.g. arnhem)",
+          "realm": "Your OurGrid region / pilot area name (e.g. arnhem or hilversum)",
           "client_id": "Your client ID",
           "client_secret": "Your client secret / password",
           "challenge_asset_id": "The OpenRemote asset ID for challenge data",
@@ -29,7 +29,7 @@
           "meter_asset_id": "Meter Asset ID"
         },
         "data_description": {
-          "realm": "Your OurGrid region name (e.g. arnhem)",
+          "realm": "Your OurGrid region / pilot area name (e.g. arnhem or hilversum)",
           "client_id": "Your client ID",
           "client_secret": "Your client secret / password",
           "challenge_asset_id": "The OpenRemote asset ID for challenge data",
